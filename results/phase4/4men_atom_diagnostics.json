@@ -1,0 +1,374 @@
+{
+  "boundary_3_5A_crossings": [
+    {
+      "classification": "FN_at_3.5A (moved_outward)",
+      "crossed_3.5A_boundary": true,
+      "delta_A": 0.1069,
+      "pred_closest_pair": "A:LEU92:CD1 -- 25K:N",
+      "pred_min_distance_A": 3.5734,
+      "ref_closest_pair": "A:LEU92:CD1 -- 25K:N",
+      "ref_min_distance_A": 3.4665,
+      "residue": "A:LEU92",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": true
+    },
+    {
+      "classification": "FP_at_3.5A (moved_inward)",
+      "crossed_3.5A_boundary": true,
+      "delta_A": -0.1657,
+      "pred_closest_pair": "A:MET149:SD -- 25K:C",
+      "pred_min_distance_A": 3.4772,
+      "ref_closest_pair": "A:MET149:SD -- 25K:C",
+      "ref_min_distance_A": 3.6429,
+      "residue": "A:MET149",
+      "within_3.5A_pred": true,
+      "within_3.5A_ref": false
+    },
+    {
+      "classification": "FN_at_3.5A (moved_outward)",
+      "crossed_3.5A_boundary": true,
+      "delta_A": 0.0599,
+      "pred_closest_pair": "A:PRO82:O -- 25K:C8",
+      "pred_min_distance_A": 3.5449,
+      "ref_closest_pair": "A:PRO82:O -- 25K:C8",
+      "ref_min_distance_A": 3.4849,
+      "residue": "A:PRO82",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": true
+    },
+    {
+      "classification": "FN_at_3.5A (moved_outward)",
+      "crossed_3.5A_boundary": true,
+      "delta_A": 0.138,
+      "pred_closest_pair": "A:TRP81:CH2 -- 25K:C2",
+      "pred_min_distance_A": 3.5584,
+      "ref_closest_pair": "A:TRP81:CH2 -- 25K:C2",
+      "ref_min_distance_A": 3.4204,
+      "residue": "A:TRP81",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": true
+    }
+  ],
+  "experiment_id": "4men_msa_s20261019_v1",
+  "key_4men_atom_pairs": [
+    {
+      "delta_A": 0.2898,
+      "ligand_atom": "25K:N2",
+      "pred_distance_A": 3.1342,
+      "protein_atom": "A:ASN140:ND2",
+      "ref_distance_A": 2.8444
+    },
+    {
+      "delta_A": 0.1006,
+      "ligand_atom": "25K:C10",
+      "pred_distance_A": 3.4537,
+      "protein_atom": "A:PHE83:CE1",
+      "ref_distance_A": 3.3531
+    },
+    {
+      "delta_A": 0.0857,
+      "ligand_atom": "25K:C12",
+      "pred_distance_A": 3.4591,
+      "protein_atom": "A:ASN140:OD1",
+      "ref_distance_A": 3.3734
+    },
+    {
+      "delta_A": 0.1149,
+      "ligand_atom": "25K:C10",
+      "pred_distance_A": 3.4934,
+      "protein_atom": "A:PHE83:CD1",
+      "ref_distance_A": 3.3785
+    },
+    {
+      "delta_A": 0.138,
+      "ligand_atom": "25K:C2",
+      "pred_distance_A": 3.5584,
+      "protein_atom": "A:TRP81:CH2",
+      "ref_distance_A": 3.4204
+    },
+    {
+      "delta_A": 0.0738,
+      "ligand_atom": "25K:N2",
+      "pred_distance_A": 3.5007,
+      "protein_atom": "A:ASN140:OD1",
+      "ref_distance_A": 3.4269
+    }
+  ],
+  "per_atom_ligand_displacements": [
+    {
+      "boltz_atom_name": "C36",
+      "ccd_atom_name": "C6",
+      "displacement_A": 0.2374,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C21",
+      "ccd_atom_name": "C12",
+      "displacement_A": 0.2322,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "N18",
+      "ccd_atom_name": "N2",
+      "displacement_A": 0.228,
+      "element": "N"
+    },
+    {
+      "boltz_atom_name": "N20",
+      "ccd_atom_name": "N3",
+      "displacement_A": 0.209,
+      "element": "N"
+    },
+    {
+      "boltz_atom_name": "N32",
+      "ccd_atom_name": "N",
+      "displacement_A": 0.1888,
+      "element": "N"
+    },
+    {
+      "boltz_atom_name": "C37",
+      "ccd_atom_name": "C5",
+      "displacement_A": 0.1769,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C35",
+      "ccd_atom_name": "C",
+      "displacement_A": 0.1233,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "N19",
+      "ccd_atom_name": "N1",
+      "displacement_A": 0.1077,
+      "element": "N"
+    },
+    {
+      "boltz_atom_name": "C25",
+      "ccd_atom_name": "C13",
+      "displacement_A": 0.106,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C31",
+      "ccd_atom_name": "C11",
+      "displacement_A": 0.1038,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C26",
+      "ccd_atom_name": "C3",
+      "displacement_A": 0.1001,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C28",
+      "ccd_atom_name": "C1",
+      "displacement_A": 0.0934,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C24",
+      "ccd_atom_name": "C2",
+      "displacement_A": 0.0916,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "N33",
+      "ccd_atom_name": "N4",
+      "displacement_A": 0.088,
+      "element": "N"
+    },
+    {
+      "boltz_atom_name": "C30",
+      "ccd_atom_name": "C7",
+      "displacement_A": 0.0858,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C29",
+      "ccd_atom_name": "C4",
+      "displacement_A": 0.081,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C34",
+      "ccd_atom_name": "C10",
+      "displacement_A": 0.0808,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C23",
+      "ccd_atom_name": "C14",
+      "displacement_A": 0.0791,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C27",
+      "ccd_atom_name": "C8",
+      "displacement_A": 0.0791,
+      "element": "C"
+    },
+    {
+      "boltz_atom_name": "C22",
+      "ccd_atom_name": "C9",
+      "displacement_A": 0.0723,
+      "element": "C"
+    }
+  ],
+  "pose_summary": {
+    "ligand_atom_displacement_max_A": 0.2374,
+    "ligand_atom_displacement_median_A": 0.102,
+    "ligand_atom_displacement_min_A": 0.0723,
+    "ligand_rmsd_A": 0.140485,
+    "protein_ca_rmsd_A": 0.191367
+  },
+  "prediction_sha256": "2d06e475e8a7cd96eb17bd81c8e9b4ce2572d2a3c057fbd1a09318852a1fb37a",
+  "reference_pdb_sha256": "a1b21bdc30365fb0ca905a6f9f00cc5955e3b382e6b726c02e4a2162be55b6a0",
+  "residue_min_distances_within_5A": [
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": 0.2898,
+      "pred_closest_pair": "A:ASN140:ND2 -- 25K:N2",
+      "pred_min_distance_A": 3.1342,
+      "ref_closest_pair": "A:ASN140:ND2 -- 25K:N2",
+      "ref_min_distance_A": 2.8444,
+      "residue": "A:ASN140",
+      "within_3.5A_pred": true,
+      "within_3.5A_ref": true
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": 0.1006,
+      "pred_closest_pair": "A:PHE83:CE1 -- 25K:C10",
+      "pred_min_distance_A": 3.4537,
+      "ref_closest_pair": "A:PHE83:CE1 -- 25K:C10",
+      "ref_min_distance_A": 3.3531,
+      "residue": "A:PHE83",
+      "within_3.5A_pred": true,
+      "within_3.5A_ref": true
+    },
+    {
+      "crossed_3.5A_boundary": true,
+      "delta_A": 0.138,
+      "pred_closest_pair": "A:TRP81:CH2 -- 25K:C2",
+      "pred_min_distance_A": 3.5584,
+      "ref_closest_pair": "A:TRP81:CH2 -- 25K:C2",
+      "ref_min_distance_A": 3.4204,
+      "residue": "A:TRP81",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": true
+    },
+    {
+      "crossed_3.5A_boundary": true,
+      "delta_A": 0.1069,
+      "pred_closest_pair": "A:LEU92:CD1 -- 25K:N",
+      "pred_min_distance_A": 3.5734,
+      "ref_closest_pair": "A:LEU92:CD1 -- 25K:N",
+      "ref_min_distance_A": 3.4665,
+      "residue": "A:LEU92",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": true
+    },
+    {
+      "crossed_3.5A_boundary": true,
+      "delta_A": 0.0599,
+      "pred_closest_pair": "A:PRO82:O -- 25K:C8",
+      "pred_min_distance_A": 3.5449,
+      "ref_closest_pair": "A:PRO82:O -- 25K:C8",
+      "ref_min_distance_A": 3.4849,
+      "residue": "A:PRO82",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": true
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": 0.0945,
+      "pred_closest_pair": "A:LEU94:CD1 -- 25K:N3",
+      "pred_min_distance_A": 3.6008,
+      "ref_closest_pair": "A:LEU94:CD1 -- 25K:N3",
+      "ref_min_distance_A": 3.5064,
+      "residue": "A:LEU94",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": -0.0027,
+      "pred_closest_pair": "A:ILE146:CB -- 25K:C14",
+      "pred_min_distance_A": 3.6006,
+      "ref_closest_pair": "A:ILE146:CB -- 25K:C14",
+      "ref_min_distance_A": 3.6033,
+      "residue": "A:ILE146",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": true,
+      "delta_A": -0.1657,
+      "pred_closest_pair": "A:MET149:SD -- 25K:C",
+      "pred_min_distance_A": 3.4772,
+      "ref_closest_pair": "A:MET149:SD -- 25K:C",
+      "ref_min_distance_A": 3.6429,
+      "residue": "A:MET149",
+      "within_3.5A_pred": true,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": -0.0048,
+      "pred_closest_pair": "A:ASP145:CB -- 25K:C",
+      "pred_min_distance_A": 3.7441,
+      "ref_closest_pair": "A:ASP145:CB -- 25K:C",
+      "ref_min_distance_A": 3.7489,
+      "residue": "A:ASP145",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": 0.0194,
+      "pred_closest_pair": "A:TYR139:CD2 -- 25K:N2",
+      "pred_min_distance_A": 3.7749,
+      "ref_closest_pair": "A:TYR139:CD2 -- 25K:N2",
+      "ref_min_distance_A": 3.7555,
+      "residue": "A:TYR139",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": -0.145,
+      "pred_closest_pair": "A:VAL87:CG2 -- 25K:C9",
+      "pred_min_distance_A": 3.6324,
+      "ref_closest_pair": "A:VAL87:CG2 -- 25K:C9",
+      "ref_min_distance_A": 3.7774,
+      "residue": "A:VAL87",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": -0.077,
+      "pred_closest_pair": "A:TYR97:CE1 -- 25K:N2",
+      "pred_min_distance_A": 4.0289,
+      "ref_closest_pair": "A:TYR97:CE1 -- 25K:N2",
+      "ref_min_distance_A": 4.106,
+      "residue": "A:TYR97",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    },
+    {
+      "crossed_3.5A_boundary": false,
+      "delta_A": 0.2375,
+      "pred_closest_pair": "A:CYS136:SG -- 25K:N1",
+      "pred_min_distance_A": 4.5814,
+      "ref_closest_pair": "A:CYS136:SG -- 25K:N1",
+      "ref_min_distance_A": 4.3439,
+      "residue": "A:CYS136",
+      "within_3.5A_pred": false,
+      "within_3.5A_ref": false
+    }
+  ],
+  "scope": "read_only_post_hoc_heavy_atom_diagnostic_not_modifying_phase3_metrics"
+}
