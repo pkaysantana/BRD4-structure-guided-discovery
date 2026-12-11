@@ -1,0 +1,39 @@
+{
+  "files": {
+    "data/phase4/brd4_bd1_pre_cutoff_corpus.json": {
+      "sha256": "f9605660155b096b5e7f6fe92b80d47e6d772df3e34d172bf7a32d3f7ef164d3",
+      "size_bytes": 265395
+    },
+    "data/phase4/ccd/A1IGX_ideal.sdf": {
+      "sha256": "189921549cc6ecc47b7ed34b5a80b64d122cd100cd2b30e379afa030bcf21ffb",
+      "size_bytes": 2430
+    },
+    "data/phase4/ccd/A1LZE_ideal.sdf": {
+      "sha256": "1abbe310a449688d512405f5b643b4a1d8a4f20387f7dad34da1ffb34064e3bc",
+      "size_bytes": 3809
+    },
+    "data/phase4/ccd/OWO_ideal.sdf": {
+      "sha256": "a08c1fd393e2f082093541de5ae2995c5efd5d0474c79ed0f975d3444742b12d",
+      "size_bytes": 2855
+    },
+    "data/phase4/ccd/X3L_ideal.sdf": {
+      "sha256": "1ae2630fae33a1a55047f3b7c3a78a7dd41b93edcbb9d523aeb321fcffc5a2fc",
+      "size_bytes": 4011
+    },
+    "data/phase4/ccd/YPB_ideal.sdf": {
+      "sha256": "e8b51898acbe599516ed5684e7d4cc2f8988593e9beb33cf2251406f5e3e02ff",
+      "size_bytes": 4438
+    },
+    "data/phase4/post_cutoff_candidates.json": {
+      "sha256": "f689ffe7fa6bbab8e66b5977c2b1ec59f571e01d3c2e3cd2f6ed5bf5a1f4921a",
+      "size_bytes": 10923
+    }
+  },
+  "rcsb_endpoints": {
+    "ccd_ideal_sdf_template": "https://files.rcsb.org/ligands/download/{comp_id}_ideal.sdf",
+    "graphql_api": "https://data.rcsb.org/graphql",
+    "search_api_v2": "https://search.rcsb.org/rcsbsearch/v2/query"
+  },
+  "retrieved_utc": "2026-12-11T16:18:33Z",
+  "schema_version": "1.0"
+}

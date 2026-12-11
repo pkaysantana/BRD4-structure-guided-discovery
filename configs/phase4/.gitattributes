@@ -1,0 +1,2 @@
+# Preserve canonical LF bytes for Phase 4 JSON plans across Windows/Linux checkouts.
+*.json -text

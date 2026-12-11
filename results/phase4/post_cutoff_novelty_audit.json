@@ -1,0 +1,782 @@
+{
+  "candidate_pairwise_tanimoto": [
+    {
+      "common_bits": 9,
+      "pdb_a": "8IBQ",
+      "pdb_b": "8V9F",
+      "tanimoto": 0.09375,
+      "union_bits": 96
+    },
+    {
+      "common_bits": 16,
+      "pdb_a": "8IBQ",
+      "pdb_b": "8WQO",
+      "tanimoto": 0.18604651162790697,
+      "union_bits": 86
+    },
+    {
+      "common_bits": 9,
+      "pdb_a": "8IBQ",
+      "pdb_b": "8YMH",
+      "tanimoto": 0.0967741935483871,
+      "union_bits": 93
+    },
+    {
+      "common_bits": 9,
+      "pdb_a": "8IBQ",
+      "pdb_b": "9FWX",
+      "tanimoto": 0.1267605633802817,
+      "union_bits": 71
+    },
+    {
+      "common_bits": 12,
+      "pdb_a": "8V9F",
+      "pdb_b": "8WQO",
+      "tanimoto": 0.11214953271028037,
+      "union_bits": 107
+    },
+    {
+      "common_bits": 12,
+      "pdb_a": "8V9F",
+      "pdb_b": "8YMH",
+      "tanimoto": 0.11214953271028037,
+      "union_bits": 107
+    },
+    {
+      "common_bits": 10,
+      "pdb_a": "8V9F",
+      "pdb_b": "9FWX",
+      "tanimoto": 0.11494252873563218,
+      "union_bits": 87
+    },
+    {
+      "common_bits": 14,
+      "pdb_a": "8WQO",
+      "pdb_b": "8YMH",
+      "tanimoto": 0.13725490196078433,
+      "union_bits": 102
+    },
+    {
+      "common_bits": 8,
+      "pdb_a": "8WQO",
+      "pdb_b": "9FWX",
+      "tanimoto": 0.09302325581395349,
+      "union_bits": 86
+    },
+    {
+      "common_bits": 8,
+      "pdb_a": "8YMH",
+      "pdb_b": "9FWX",
+      "tanimoto": 0.09302325581395349,
+      "union_bits": 86
+    }
+  ],
+  "candidates": [
+    {
+      "initial_release_date": "2023-10-04",
+      "ligand": {
+        "chiral_center_count": 0,
+        "chiral_centers": [],
+        "comp_id": "OWO",
+        "formula": "C18 H16 F N5",
+        "heavy_atom_count": 24,
+        "ideal_sdf_path": "data/phase4/ccd/OWO_ideal.sdf",
+        "in_pre_cutoff_brd4_bd1_corpus": false,
+        "inchikey": "RPWDTXPUVLCSDW-UHFFFAOYSA-N",
+        "is_chiral": false,
+        "is_macrocycle": false,
+        "name": "7-[2-fluoranyl-3-(1,3,5-trimethylpyrazol-4-yl)phenyl]-1~{H}-imidazo[4,5-b]pyridine",
+        "rscc": 0.943,
+        "smiles_stereo": "Cc1c(c(n(n1)C)C)c2cccc(c2F)c3ccnc4c3[nH]cn4"
+      },
+      "max_tanimoto_pre_cutoff_brd4_bd1": 0.18666666666666668,
+      "nearest_pre_cutoff_bits": {
+        "common_bits": 14,
+        "on_bits_candidate": 44,
+        "on_bits_neighbor": 45,
+        "union_bits": 75
+      },
+      "nearest_pre_cutoff_comp_id": "08J",
+      "nearest_pre_cutoff_earliest_release_date": "2011-11-23",
+      "nearest_pre_cutoff_name": "8-chloro-6-(2-fluorophenyl)-1-methyl-4H-imidazo[1,5-a][1,4]benzodiazepine",
+      "nearest_pre_cutoff_pdb_ids": [
+        "3U5K"
+      ],
+      "novelty_stratum": "low_similarity",
+      "pdb_id": "8IBQ",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          165
+        ],
+        "auth_asym_id": "A",
+        "mutation_count": 0,
+        "sequence_length": 123,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1021/acs.jmedchem.3c00372",
+      "r_free": 0.2437,
+      "resolution_A": 1.45,
+      "selection_rationale": "Low-similarity achiral scaffold (imidazopyridine-fluorophenyl-trimethylpyrazole) testing genuinely novel post-cutoff chemistry.",
+      "tanimoto_vs_25K": {
+        "common_bits": 9,
+        "on_bits_a": 44,
+        "on_bits_b": 38,
+        "tanimoto": 0.1232876712328767,
+        "union_bits": 73
+      },
+      "tanimoto_vs_A1IGX": {
+        "common_bits": 9,
+        "on_bits_a": 44,
+        "on_bits_b": 36,
+        "tanimoto": 0.1267605633802817,
+        "union_bits": 71
+      },
+      "title": "Bromodomain and Extra-terminal Domain (BET) BRD4",
+      "top_3_nearest_neighbors": [
+        {
+          "common_bits": 14,
+          "comp_id": "08J",
+          "earliest_release_date": "2011-11-23",
+          "inchikey": "DDLIGBOFAVUZHB-UHFFFAOYSA-N",
+          "name": "8-chloro-6-(2-fluorophenyl)-1-methyl-4H-imidazo[1,5-a][1,4]benzodiazepine",
+          "on_bits_candidate": 44,
+          "on_bits_neighbor": 45,
+          "pre_cutoff_pdb_ids": [
+            "3U5K"
+          ],
+          "tanimoto": 0.18666666666666668,
+          "union_bits": 75
+        },
+        {
+          "common_bits": 16,
+          "comp_id": "2RJ",
+          "earliest_release_date": "2014-03-05",
+          "inchikey": "YJNZNIAEANFDMJ-UHFFFAOYSA-N",
+          "name": "2-(2,3-dimethylphenoxy)-4-[4-(4-fluorophenyl)-1-(piperidin-4-yl)-1H-imidazol-5-yl]pyrimidine",
+          "on_bits_candidate": 44,
+          "on_bits_neighbor": 58,
+          "pre_cutoff_pdb_ids": [
+            "4O7B"
+          ],
+          "tanimoto": 0.18604651162790697,
+          "union_bits": 86
+        },
+        {
+          "common_bits": 10,
+          "comp_id": "HH8",
+          "earliest_release_date": "2022-11-23",
+          "inchikey": "QYXNSNJTMIEAPG-UHFFFAOYSA-N",
+          "name": "4-bromanyl-1,8-naphthyridine",
+          "on_bits_candidate": 44,
+          "on_bits_neighbor": 21,
+          "pre_cutoff_pdb_ids": [
+            "7ZAJ"
+          ],
+          "tanimoto": 0.18181818181818182,
+          "union_bits": 55
+        }
+      ]
+    },
+    {
+      "initial_release_date": "2024-12-18",
+      "ligand": {
+        "chiral_center_count": 1,
+        "chiral_centers": [
+          {
+            "atom_idx": 5,
+            "cip": "S"
+          }
+        ],
+        "comp_id": "YPB",
+        "formula": "C27 H27 N3 O6",
+        "heavy_atom_count": 36,
+        "ideal_sdf_path": "data/phase4/ccd/YPB_ideal.sdf",
+        "in_pre_cutoff_brd4_bd1_corpus": false,
+        "inchikey": "ILMBIUFRDHNTSS-JOCHJYFZSA-N",
+        "is_chiral": true,
+        "is_macrocycle": true,
+        "name": "(4bS)-1-ethyl-7,20-dimethyl-4b,10,11,21-tetrahydro-2H,17H-dibenzo[12',13':5',6'][1,4,8]trioxacyclotridecino[11',10':4,5]pyrido[2,3-d]pyrimidine-2,4,19(1H,3H)-trione",
+        "rscc": 0.972,
+        "smiles_stereo": "CCN1C2=C([C@@H]3c4ccc(cc4OCCOc5ccccc5COC(=O)C3=C(N2)C)C)C(=O)NC1=O"
+      },
+      "max_tanimoto_pre_cutoff_brd4_bd1": 0.5352112676056338,
+      "nearest_pre_cutoff_bits": {
+        "common_bits": 38,
+        "on_bits_candidate": 61,
+        "on_bits_neighbor": 48,
+        "union_bits": 71
+      },
+      "nearest_pre_cutoff_comp_id": "6RX",
+      "nearest_pre_cutoff_earliest_release_date": "2017-08-02",
+      "nearest_pre_cutoff_name": "(5~{S})-1-ethyl-5-(4-methylphenyl)-8,9-dihydro-5~{H}-furo[3,4]pyrido[3,5-~{b}]pyrimidine-2,4,6-trione",
+      "nearest_pre_cutoff_pdb_ids": [
+        "5KDH"
+      ],
+      "novelty_stratum": "moderate_similarity",
+      "pdb_id": "8V9F",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          168
+        ],
+        "auth_asym_id": "A",
+        "mutation_count": 0,
+        "sequence_length": 127,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1016/j.ejmech.2025.117504",
+      "r_free": 0.1999,
+      "resolution_A": 1.22,
+      "selection_rationale": "Moderate-similarity chiral (4bS) 13-membered macrocyclic pyrido[2,3-d]pyrimidine-trione exercising macrocycle conformation and 3D chirality validation.",
+      "tanimoto_vs_25K": {
+        "common_bits": 10,
+        "on_bits_a": 61,
+        "on_bits_b": 38,
+        "tanimoto": 0.11235955056179775,
+        "union_bits": 89
+      },
+      "tanimoto_vs_A1IGX": {
+        "common_bits": 10,
+        "on_bits_a": 61,
+        "on_bits_b": 36,
+        "tanimoto": 0.11494252873563218,
+        "union_bits": 87
+      },
+      "title": "BRD4 BD1 liganded with macrocyclic compound 2d (JJ-II-363A)",
+      "top_3_nearest_neighbors": [
+        {
+          "common_bits": 38,
+          "comp_id": "6RX",
+          "earliest_release_date": "2017-08-02",
+          "inchikey": "MUOCQMZJLRQTRD-GFCCVEGCSA-N",
+          "name": "(5~{S})-1-ethyl-5-(4-methylphenyl)-8,9-dihydro-5~{H}-furo[3,4]pyrido[3,5-~{b}]pyrimidine-2,4,6-trione",
+          "on_bits_candidate": 61,
+          "on_bits_neighbor": 48,
+          "pre_cutoff_pdb_ids": [
+            "5KDH"
+          ],
+          "tanimoto": 0.5352112676056338,
+          "union_bits": 71
+        },
+        {
+          "common_bits": 32,
+          "comp_id": "OFR",
+          "earliest_release_date": "2022-08-24",
+          "inchikey": "WWSMMSQOAGMCFL-MRXNPFEDSA-N",
+          "name": "prop-2-en-1-yl (5S)-1-ethyl-7-methyl-5-(4-methylphenyl)-2,4-dioxo-1,2,3,4,5,8-hexahydropyrido[2,3-d]pyrimidine-6-carboxylate",
+          "on_bits_candidate": 61,
+          "on_bits_neighbor": 53,
+          "pre_cutoff_pdb_ids": [
+            "7UTY"
+          ],
+          "tanimoto": 0.3902439024390244,
+          "union_bits": 82
+        },
+        {
+          "common_bits": 33,
+          "comp_id": "XZG",
+          "earliest_release_date": "2022-07-06",
+          "inchikey": "NSZRAHFWJGEQDI-RUZDIDTESA-N",
+          "name": "(5R)-1-ethyl-5-(4-methylphenyl)-7-({1-[(4-nitrophenyl)methyl]piperidin-4-yl}methyl)-5,7,8,9-tetrahydro-1H-pyrrolo[3',4':5,6]pyrido[2,3-d]pyrimidine-2,4,6(3H)-trione",
+          "on_bits_candidate": 61,
+          "on_bits_neighbor": 71,
+          "pre_cutoff_pdb_ids": [
+            "7LH8"
+          ],
+          "tanimoto": 0.3333333333333333,
+          "union_bits": 99
+        }
+      ]
+    },
+    {
+      "initial_release_date": "2024-07-24",
+      "ligand": {
+        "chiral_center_count": 1,
+        "chiral_centers": [
+          {
+            "atom_idx": 21,
+            "cip": "R"
+          }
+        ],
+        "comp_id": "X3L",
+        "formula": "C22 H27 N7 O",
+        "heavy_atom_count": 30,
+        "ideal_sdf_path": "data/phase4/ccd/X3L_ideal.sdf",
+        "in_pre_cutoff_brd4_bd1_corpus": false,
+        "inchikey": "QXGVEYHHHIIWTF-OAHLLOKOSA-N",
+        "is_chiral": true,
+        "is_macrocycle": false,
+        "name": "(3~{R})-6-[[4-(3,5-dimethyl-1~{H}-pyrazol-4-yl)pyrimidin-2-yl]amino]-1,3-dimethyl-4-propan-2-yl-3~{H}-quinoxalin-2-one",
+        "rscc": 0.945,
+        "smiles_stereo": "Cc1c(c(n[nH]1)C)c2ccnc(n2)Nc3ccc4c(c3)N([C@@H](C(=O)N4C)C)C(C)C"
+      },
+      "max_tanimoto_pre_cutoff_brd4_bd1": 0.703125,
+      "nearest_pre_cutoff_bits": {
+        "common_bits": 45,
+        "on_bits_candidate": 58,
+        "on_bits_neighbor": 51,
+        "union_bits": 64
+      },
+      "nearest_pre_cutoff_comp_id": "EDF",
+      "nearest_pre_cutoff_earliest_release_date": "2020-12-16",
+      "nearest_pre_cutoff_name": "(3~{R})-1,3-dimethyl-6-[(4-phenylpyrimidin-2-yl)amino]-4-propan-2-yl-3~{H}-quinoxalin-2-one",
+      "nearest_pre_cutoff_pdb_ids": [
+        "6LIH"
+      ],
+      "novelty_stratum": "high_similarity",
+      "pdb_id": "8WQO",
+      "polymer": {
+        "aligned_uniprot_range": [
+          42,
+          165
+        ],
+        "auth_asym_id": "A",
+        "mutation_count": 0,
+        "sequence_length": 124,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1021/acs.jmedchem.4c01933",
+      "r_free": 0.2122,
+      "resolution_A": 1.13,
+      "selection_rationale": "High-similarity chiral (3R) quinoxalin-2-one inhibitor (DI106) anchoring the high-similarity end of the novelty gradient with 3D chirality validation.",
+      "tanimoto_vs_25K": {
+        "common_bits": 10,
+        "on_bits_a": 58,
+        "on_bits_b": 38,
+        "tanimoto": 0.11627906976744186,
+        "union_bits": 86
+      },
+      "tanimoto_vs_A1IGX": {
+        "common_bits": 8,
+        "on_bits_a": 58,
+        "on_bits_b": 36,
+        "tanimoto": 0.09302325581395349,
+        "union_bits": 86
+      },
+      "title": "Crystal structure of BRD4-BD1 bound with DI106",
+      "top_3_nearest_neighbors": [
+        {
+          "common_bits": 45,
+          "comp_id": "EDF",
+          "earliest_release_date": "2020-12-16",
+          "inchikey": "KWZYVXCTSOTEMY-MRXNPFEDSA-N",
+          "name": "(3~{R})-1,3-dimethyl-6-[(4-phenylpyrimidin-2-yl)amino]-4-propan-2-yl-3~{H}-quinoxalin-2-one",
+          "on_bits_candidate": 58,
+          "on_bits_neighbor": 51,
+          "pre_cutoff_pdb_ids": [
+            "6LIH"
+          ],
+          "tanimoto": 0.703125,
+          "union_bits": 64
+        },
+        {
+          "common_bits": 45,
+          "comp_id": "EE9",
+          "earliest_release_date": "2020-12-16",
+          "inchikey": "SBOSVLRBKPEZMQ-QGZVFWFLSA-N",
+          "name": "(3~{R})-6-[(4-isoquinolin-4-ylpyrimidin-2-yl)amino]-1,3-dimethyl-4-propan-2-yl-3~{H}-quinoxalin-2-one",
+          "on_bits_candidate": 58,
+          "on_bits_neighbor": 60,
+          "pre_cutoff_pdb_ids": [
+            "6LIM"
+          ],
+          "tanimoto": 0.6164383561643836,
+          "union_bits": 73
+        },
+        {
+          "common_bits": 26,
+          "comp_id": "8F0",
+          "earliest_release_date": "2018-05-02",
+          "inchikey": "UJLYWYBIZBFHNH-HOTGVXAUSA-N",
+          "name": "(3~{S})-4-cyclopropyl-1,3-dimethyl-6-[[(1~{S})-1-(4-methylphenyl)ethyl]amino]-3~{H}-quinoxalin-2-one",
+          "on_bits_candidate": 58,
+          "on_bits_neighbor": 46,
+          "pre_cutoff_pdb_ids": [
+            "5XI4"
+          ],
+          "tanimoto": 0.3333333333333333,
+          "union_bits": 78
+        }
+      ]
+    },
+    {
+      "initial_release_date": "2025-03-12",
+      "ligand": {
+        "chiral_center_count": 1,
+        "chiral_centers": [
+          {
+            "atom_idx": 1,
+            "cip": "R"
+          }
+        ],
+        "comp_id": "A1LZE",
+        "formula": "C19 H25 N5 O4 S",
+        "heavy_atom_count": 29,
+        "ideal_sdf_path": "data/phase4/ccd/A1LZE_ideal.sdf",
+        "in_pre_cutoff_brd4_bd1_corpus": false,
+        "inchikey": "XQODQNSFZKRZIC-CYBMUJFWSA-N",
+        "is_chiral": true,
+        "is_macrocycle": false,
+        "name": "5-methyl-2-{[(2R)-2-methyl-4-methylsulfonyl-piperazin-1-yl]methyl}-7-(1-methylpyrazol-3-yl)furo[3,2-c]pyridin-4-one",
+        "rscc": 0.984,
+        "smiles_stereo": "C[C@@H]1CN(CCN1Cc2cc3c(o2)C(=CN(C3=O)C)c4ccn(n4)C)S(=O)(=O)C"
+      },
+      "max_tanimoto_pre_cutoff_brd4_bd1": 0.29545454545454547,
+      "nearest_pre_cutoff_bits": {
+        "common_bits": 26,
+        "on_bits_candidate": 58,
+        "on_bits_neighbor": 56,
+        "union_bits": 88
+      },
+      "nearest_pre_cutoff_comp_id": "N1D",
+      "nearest_pre_cutoff_earliest_release_date": "2015-04-22",
+      "nearest_pre_cutoff_name": "7-(3,4-dimethoxyphenyl)-5-methyl-2-(4-methylsulfonylpiperazin-1-yl)carbonyl-thieno[3,2-c]pyridin-4-one",
+      "nearest_pre_cutoff_pdb_ids": [
+        "4UIZ"
+      ],
+      "novelty_stratum": "low_similarity",
+      "pdb_id": "8YMH",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          168
+        ],
+        "auth_asym_id": "A",
+        "mutation_count": 0,
+        "sequence_length": 128,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1016/j.bmcl.2024.129848",
+      "r_free": 0.2084,
+      "resolution_A": 1.04,
+      "selection_rationale": "Low-similarity ultra-high-resolution (1.04 A) chiral (2R) furo[3,2-c]pyridin-4-one sulfonylpiperazine combining low-similarity novelty with 3D chirality validation.",
+      "tanimoto_vs_25K": {
+        "common_bits": 10,
+        "on_bits_a": 58,
+        "on_bits_b": 38,
+        "tanimoto": 0.11627906976744186,
+        "union_bits": 86
+      },
+      "tanimoto_vs_A1IGX": {
+        "common_bits": 8,
+        "on_bits_a": 58,
+        "on_bits_b": 36,
+        "tanimoto": 0.09302325581395349,
+        "union_bits": 86
+      },
+      "title": "BRD4-BD1 in complex with 5-methyl-2-{[(2R)-2-methyl-4-methylsulfonyl-piperazin-1-yl]methyl}-7-(1-methylpyrazol-3-yl)furo[3,2-c]pyridin-4-one",
+      "top_3_nearest_neighbors": [
+        {
+          "common_bits": 26,
+          "comp_id": "N1D",
+          "earliest_release_date": "2015-04-22",
+          "inchikey": "BEIFGZXXCPXAAY-UHFFFAOYSA-N",
+          "name": "7-(3,4-dimethoxyphenyl)-5-methyl-2-(4-methylsulfonylpiperazin-1-yl)carbonyl-thieno[3,2-c]pyridin-4-one",
+          "on_bits_candidate": 58,
+          "on_bits_neighbor": 56,
+          "pre_cutoff_pdb_ids": [
+            "4UIZ"
+          ],
+          "tanimoto": 0.29545454545454547,
+          "union_bits": 88
+        },
+        {
+          "common_bits": 23,
+          "comp_id": "UHI",
+          "earliest_release_date": "2023-03-29",
+          "inchikey": "UWZAJPITKGWMFJ-UHFFFAOYSA-N",
+          "name": "(4P)-4-[2-(cyclopropylmethoxy)-5-(methanesulfonyl)phenyl]-2-methylisoquinolin-1(2H)-one",
+          "on_bits_candidate": 58,
+          "on_bits_neighbor": 47,
+          "pre_cutoff_pdb_ids": [
+            "8E3W"
+          ],
+          "tanimoto": 0.2804878048780488,
+          "union_bits": 82
+        },
+        {
+          "common_bits": 23,
+          "comp_id": "F5V",
+          "earliest_release_date": "2018-05-02",
+          "inchikey": "XUAJCFLNMSRSIO-UHFFFAOYSA-N",
+          "name": "N-{3-[2-methyl-6-(1-methyl-1H-pyrazol-4-yl)-1-oxo-1,2-dihydroisoquinolin-4-yl]phenyl}methanesulfonamide",
+          "on_bits_candidate": 58,
+          "on_bits_neighbor": 50,
+          "pre_cutoff_pdb_ids": [
+            "6CKR"
+          ],
+          "tanimoto": 0.27058823529411763,
+          "union_bits": 85
+        }
+      ]
+    },
+    {
+      "initial_release_date": "2024-08-07",
+      "ligand": {
+        "chiral_center_count": 0,
+        "chiral_centers": [],
+        "comp_id": "A1IGX",
+        "formula": "C14 H15 N5",
+        "heavy_atom_count": 19,
+        "ideal_sdf_path": "data/phase4/ccd/A1IGX_ideal.sdf",
+        "in_pre_cutoff_brd4_bd1_corpus": false,
+        "inchikey": "PVZFGNSODNZOQM-UHFFFAOYSA-N",
+        "is_chiral": false,
+        "is_macrocycle": false,
+        "name": "3-methyl-~{N}-(2-phenylethyl)-[1,2,4]triazolo[4,3-b]pyridazin-6-amine",
+        "rscc": 0.934,
+        "smiles_stereo": "Cc1nnc2n1nc(cc2)NCCc3ccccc3"
+      },
+      "max_tanimoto_pre_cutoff_brd4_bd1": 0.62,
+      "nearest_pre_cutoff_bits": {
+        "common_bits": 31,
+        "on_bits_candidate": 36,
+        "on_bits_neighbor": 45,
+        "union_bits": 50
+      },
+      "nearest_pre_cutoff_comp_id": "KCL",
+      "nearest_pre_cutoff_earliest_release_date": "2023-01-18",
+      "nearest_pre_cutoff_name": "~{N}-[2-(1~{H}-indol-3-yl)ethyl]-3-methyl-[1,2,4]triazolo[4,3-b]pyridazin-6-amine",
+      "nearest_pre_cutoff_pdb_ids": [
+        "8GQ0"
+      ],
+      "novelty_stratum": "moderate_similarity",
+      "pdb_id": "9FWX",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          168
+        ],
+        "auth_asym_id": "A",
+        "mutation_count": 0,
+        "sequence_length": 127,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1021/acs.jmedchem.4c01128",
+      "r_free": 0.1901,
+      "resolution_A": 1.25,
+      "selection_rationale": "Required Phase 2/4 held-out complex (MEN1404BS; 1.25 A); moderate similarity to pre-cutoff BRD4-BD1 (nearest neighbor KCL in 8GQ0) despite low pairwise similarity (10/64) to 4MEN/25K. Duplicate 32SC excluded.",
+      "tanimoto_vs_25K": {
+        "common_bits": 10,
+        "on_bits_a": 36,
+        "on_bits_b": 38,
+        "tanimoto": 0.15625,
+        "union_bits": 64
+      },
+      "tanimoto_vs_A1IGX": {
+        "common_bits": 36,
+        "on_bits_a": 36,
+        "on_bits_b": 36,
+        "tanimoto": 1.0,
+        "union_bits": 36
+      },
+      "title": "Crystal structure of BRD4 BD1 with MEN1404BS.",
+      "top_3_nearest_neighbors": [
+        {
+          "common_bits": 31,
+          "comp_id": "KCL",
+          "earliest_release_date": "2023-01-18",
+          "inchikey": "BINRVQZAEZOQTG-UHFFFAOYSA-N",
+          "name": "~{N}-[2-(1~{H}-indol-3-yl)ethyl]-3-methyl-[1,2,4]triazolo[4,3-b]pyridazin-6-amine",
+          "on_bits_candidate": 36,
+          "on_bits_neighbor": 45,
+          "pre_cutoff_pdb_ids": [
+            "8GQ0"
+          ],
+          "tanimoto": 0.62,
+          "union_bits": 50
+        },
+        {
+          "common_bits": 25,
+          "comp_id": "JLX",
+          "earliest_release_date": "2023-01-18",
+          "inchikey": "FZKFDCYCUKXFBX-UHFFFAOYSA-N",
+          "name": "N-[2-(1H-indol-3-yl)ethyl]-3-(trifluoromethyl)-[1,2,4]triazolo[4,3-b]pyridazin-6-amine",
+          "on_bits_candidate": 36,
+          "on_bits_neighbor": 48,
+          "pre_cutoff_pdb_ids": [
+            "7YQ9"
+          ],
+          "tanimoto": 0.423728813559322,
+          "union_bits": 59
+        },
+        {
+          "common_bits": 21,
+          "comp_id": "7E7",
+          "earliest_release_date": "2017-09-27",
+          "inchikey": "PABNTFSOLMJZLZ-UHFFFAOYSA-N",
+          "name": "3-methyl-6-(1-methyl-5-phenoxy-pyrazol-4-yl)-[1,2,4]triazolo[4,3-b]pyridazine",
+          "on_bits_candidate": 36,
+          "on_bits_neighbor": 42,
+          "pre_cutoff_pdb_ids": [
+            "5M3A"
+          ],
+          "tanimoto": 0.3684210526315789,
+          "union_bits": 57
+        }
+      ]
+    }
+  ],
+  "cross_checks": {
+    "25K_vs_A1IGX_morgan": {
+      "common_bits": 10,
+      "on_bits_a": 38,
+      "on_bits_b": 36,
+      "tanimoto": 0.15625,
+      "union_bits": 64
+    },
+    "32SC_assessment_reference": "data/phase2/review/32SC_assessment.json",
+    "matches_32SC_assessment_10_over_64": true
+  },
+  "cutoff_date": "2023-06-01",
+  "excluded_duplicates": [
+    {
+      "assessment_reference": "data/phase2/review/32SC_assessment.json",
+      "duplicate_of_pdb_id": "9FWX",
+      "earliest_public_release_date": "2024-08-07",
+      "excluded_initial_release_date": "2026-08-05",
+      "excluded_pdb_id": "32SC",
+      "ligand_comp_id": "A1IGX",
+      "reason": "Exact coordinate duplicate of 9FWX (protein CA RMSD 6.61e-15 A, ligand RMSD 5.67e-15 A across all 1081 heavy atoms); not an independent 2026 structure."
+    }
+  ],
+  "fingerprint_spec": {
+    "heavy_atom_graph": true,
+    "matches_phase1_function": "brd4_analysis.descriptors.tanimoto_morgan",
+    "nbits": 2048,
+    "radius": 2,
+    "remove_hs": true,
+    "type": "Morgan"
+  },
+  "held_out_summary": {
+    "candidate_count": 5,
+    "chiral_candidate_count": 3,
+    "macrocycle_candidate_count": 1,
+    "max_intra_benchmark_tanimoto": 0.18604651162790697,
+    "stratum_counts": {
+      "high_similarity": 1,
+      "low_similarity": 2,
+      "moderate_similarity": 2
+    },
+    "unique_inchikey_count": 5
+  },
+  "novelty_strata_spec": {
+    "high_similarity": "max_tanimoto >= 0.65",
+    "low_similarity": "max_tanimoto < 0.40",
+    "moderate_similarity": "0.40 <= max_tanimoto < 0.65",
+    "thresholds": {
+      "low_upper_exclusive": 0.4,
+      "moderate_upper_exclusive": 0.65
+    }
+  },
+  "pre_cutoff_corpus_summary": {
+    "bd1_domain_filter": {
+      "bd1_only_count": 563,
+      "bd1_plus_bd2_tandem_count": 2,
+      "bd1_plus_bd2_tandem_pdb_ids": [
+        "6DNE",
+        "9M0F"
+      ],
+      "bd2_only_excluded_count": 55,
+      "core_residue_window": [
+        55,
+        160
+      ],
+      "description": "Polymer entity aligned to UniProt O60885 overlapping BD1 core residues 55-160 by >= 60 residues (excludes BD2-only structures around 350-460 and non-bromodomain C-terminal peptides).",
+      "min_overlap_residues": 60,
+      "other_non_bd_excluded_count": 1,
+      "other_non_bd_excluded_pdb_ids": [
+        "2NNU"
+      ],
+      "post_cutoff_bd1_pdb_count": 86,
+      "pre_cutoff_bd1_pdb_count": 479,
+      "rcsb_o60885_xray_total": 621
+    },
+    "excluded_sanitization_failed": [
+      {
+        "comp_id": "QIY",
+        "earliest_release_date": "2023-02-15",
+        "formula": "C50 H63 Cl2 N9 O9 S",
+        "heavy_atom_count": 71,
+        "name": "(2S,4R)-N-[(1S)-1-(4-chlorophenyl)-3-[2-[2-[2-[2-[2-[(9S)-7-(4-chlorophenyl)-4,5,13-trimethyl-3-thia-1,8$l^{5},11,12-tetrazatricyclo[8.3.0.0^{2,6}]trideca-2(6),4,7,10,12-pentaen-9-yl]ethanoylamino]ethoxy]ethoxy]ethoxy]ethylamino]-3-oxidanylidene-propyl]-1-[(2R)-3-methyl-2-(3-methyl-1,2-oxazol-5-yl)butanoyl]-4-oxidanyl-pyrrolidine-2-carboxamide",
+        "pre_cutoff_pdb_ids": [
+          "8BDS"
+        ],
+        "rcsb_inchikey": "FWYJZESSPDZGOM-YLIPSVQPSA-N",
+        "reason": "RDKit Chem.MolFromSmiles sanitization failed (deposited CCD valence error; also fails RDKit sanitization from CCD ideal SDF)",
+        "smiles_stereo": "Cc1cc(on1)[C@@H](C(C)C)C(=O)N2C[C@@H](C[C@H]2C(=O)N[C@@H](CC(=O)NCCOCCOCCOCCNC(=O)C[C@H]3c4nnc(n4-c5c(c(c(s5)C)C)C(=[NH2]3)c6ccc(cc6)Cl)C)c7ccc(cc7)Cl)O"
+      }
+    ],
+    "experimental_method": "X-RAY DIFFRACTION",
+    "ligand_filter": {
+      "excluded_component_ids": [
+        "1PE",
+        "ACT",
+        "ACY",
+        "B3P",
+        "BME",
+        "BU3",
+        "CA",
+        "CIT",
+        "CL",
+        "DMS",
+        "DTT",
+        "EDO",
+        "EPE",
+        "FMT",
+        "GLU",
+        "GOL",
+        "HOH",
+        "IOD",
+        "K",
+        "MES",
+        "MG",
+        "MPD",
+        "NA",
+        "NH2",
+        "NI",
+        "NO3",
+        "O4B",
+        "P4G",
+        "P6G",
+        "PEG",
+        "PGE",
+        "PO4",
+        "SCN",
+        "SIN",
+        "SO4",
+        "TRS",
+        "UNX",
+        "ZN"
+      ],
+      "min_heavy_atom_count": 8,
+      "rdkit_sanitization": "Chem.MolFromSmiles(SMILES_stereo or SMILES) followed by Chem.RemoveHs(mol)",
+      "required_chem_comp_type": "non-polymer"
+    },
+    "summary_counts": {
+      "pre_cutoff_bd1_pdb_entries": 479,
+      "pre_cutoff_bd1_pdb_entries_with_valid_ligand": 437,
+      "sanitization_failed_ccd_ligands": 1,
+      "unique_inchikeys": 424,
+      "unique_valid_ccd_ligands": 424
+    },
+    "uniprot_accession": "O60885"
+  },
+  "provenance": {
+    "control_25k_sdf_path": "data/ccd/25K_ideal.sdf",
+    "control_25k_sdf_sha256": "2e978f1ec28868bcb8595e0001dd7964e8dc196a6f8a236a6c0dc6e3e48eb81b",
+    "files_verified": 7,
+    "manifest_path": "data/phase4/manifest.json",
+    "manifest_sha256": "93bcdbebb1148b468921e012fe8b80155289bb47fa8d490d2556a90e5fd8a195",
+    "manifest_verified": true,
+    "retrieved_utc": "2026-12-11T16:18:33Z"
+  },
+  "schema_version": "1.0",
+  "scope_limitations": [
+    "Checks chemical similarity strictly against experimental X-ray human BRD4-BD1 (UniProt O60885) non-polymer ligands released in RCSB PDB on or before 2023-06-01.",
+    "Does NOT audit against full ChEMBL, PubChem, Boltz-2 distillation/training datasets, or unpublished checkpoint weights.",
+    "Does NOT include other BET bromodomains (BRD2, BRD3, BRDT) or BRD4-BD2-only crystal structures; a ligand classified as low_similarity vs BRD4-BD1 could still have closer pre-cutoff analogs in BRD2/3/T or BRD4-BD2.",
+    "One pre-cutoff BRD4-BD1 CCD component (QIY in 8BDS, 2023-02-15) is excluded because its deposited CCD contains an invalid pentavalent neutral nitrogen that fails RDKit sanitization from both SMILES and ideal SDF."
+  ]
+}

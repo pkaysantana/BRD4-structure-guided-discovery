@@ -1,0 +1,285 @@
+{
+  "candidates": [
+    {
+      "deposit_date": "2023-02-10",
+      "initial_release_date": "2023-10-04",
+      "ligand": {
+        "all_pdb_entries_with_comp_id": [
+          "8IBQ",
+          "8IDH"
+        ],
+        "canonical_isomeric_smiles": "Cc1nn(C)c(C)c1-c1cccc(-c2ccnc3nc[nH]c23)c1F",
+        "chiral_center_count": 0,
+        "chiral_centers": [],
+        "comp_id": "OWO",
+        "covalent_bond_count": 0,
+        "formula": "C18 H16 F N5",
+        "formula_weight": 321.352,
+        "heavy_atom_count": 24,
+        "ideal_sdf_path": "data/phase4/ccd/OWO_ideal.sdf",
+        "inchikey": "RPWDTXPUVLCSDW-UHFFFAOYSA-N",
+        "is_chiral": false,
+        "is_macrocycle": false,
+        "ligand_altlocs": [
+          "."
+        ],
+        "ligand_min_occupancy": 1.0,
+        "name": "7-[2-fluoranyl-3-(1,3,5-trimethylpyrazol-4-yl)phenyl]-1~{H}-imidazo[4,5-b]pyridine",
+        "rscc": 0.943,
+        "smiles_stereo": "Cc1c(c(n(n1)C)C)c2cccc(c2F)c3ccnc4c3[nH]cn4"
+      },
+      "pdb_id": "8IBQ",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          165
+        ],
+        "auth_asym_id": "A",
+        "chain_count": 1,
+        "mutation_count": 0,
+        "sequence": "MNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELP",
+        "sequence_length": 123,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1021/acs.jmedchem.3c00372",
+      "r_free": 0.2437,
+      "resolution_A": 1.45,
+      "selection_rationale": "Low-similarity achiral scaffold (imidazopyridine-fluorophenyl-trimethylpyrazole) testing genuinely novel post-cutoff chemistry.",
+      "title": "Bromodomain and Extra-terminal Domain (BET) BRD4"
+    },
+    {
+      "deposit_date": "2023-12-08",
+      "initial_release_date": "2024-12-18",
+      "ligand": {
+        "all_pdb_entries_with_comp_id": [
+          "8V9F"
+        ],
+        "canonical_isomeric_smiles": "CCn1c2c(c(=O)[nH]c1=O)[C@H]1C(=C(C)N2)C(=O)OCc2ccccc2OCCOc2cc(C)ccc21",
+        "chiral_center_count": 1,
+        "chiral_centers": [
+          {
+            "atom_idx": 5,
+            "cip": "S"
+          }
+        ],
+        "comp_id": "YPB",
+        "covalent_bond_count": 0,
+        "formula": "C27 H27 N3 O6",
+        "formula_weight": 489.52,
+        "heavy_atom_count": 36,
+        "ideal_sdf_path": "data/phase4/ccd/YPB_ideal.sdf",
+        "inchikey": "ILMBIUFRDHNTSS-JOCHJYFZSA-N",
+        "is_chiral": true,
+        "is_macrocycle": true,
+        "ligand_altlocs": [
+          "."
+        ],
+        "ligand_min_occupancy": 1.0,
+        "name": "(4bS)-1-ethyl-7,20-dimethyl-4b,10,11,21-tetrahydro-2H,17H-dibenzo[12',13':5',6'][1,4,8]trioxacyclotridecino[11',10':4,5]pyrido[2,3-d]pyrimidine-2,4,19(1H,3H)-trione",
+        "rscc": 0.972,
+        "smiles_stereo": "CCN1C2=C([C@@H]3c4ccc(cc4OCCOc5ccccc5COC(=O)C3=C(N2)C)C)C(=O)NC1=O"
+      },
+      "pdb_id": "8V9F",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          168
+        ],
+        "auth_asym_id": "A",
+        "chain_count": 1,
+        "mutation_count": 0,
+        "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+        "sequence_length": 127,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1016/j.ejmech.2025.117504",
+      "r_free": 0.1999,
+      "resolution_A": 1.22,
+      "selection_rationale": "Moderate-similarity chiral (4bS) 13-membered macrocyclic pyrido[2,3-d]pyrimidine-trione exercising macrocycle conformation and 3D chirality validation.",
+      "title": "BRD4 BD1 liganded with macrocyclic compound 2d (JJ-II-363A)"
+    },
+    {
+      "deposit_date": "2023-10-12",
+      "initial_release_date": "2024-07-24",
+      "ligand": {
+        "all_pdb_entries_with_comp_id": [
+          "8WQO"
+        ],
+        "canonical_isomeric_smiles": "Cc1n[nH]c(C)c1-c1ccnc(Nc2ccc3c(c2)N(C(C)C)[C@H](C)C(=O)N3C)n1",
+        "chiral_center_count": 1,
+        "chiral_centers": [
+          {
+            "atom_idx": 21,
+            "cip": "R"
+          }
+        ],
+        "comp_id": "X3L",
+        "covalent_bond_count": 0,
+        "formula": "C22 H27 N7 O",
+        "formula_weight": 405.496,
+        "heavy_atom_count": 30,
+        "ideal_sdf_path": "data/phase4/ccd/X3L_ideal.sdf",
+        "inchikey": "QXGVEYHHHIIWTF-OAHLLOKOSA-N",
+        "is_chiral": true,
+        "is_macrocycle": false,
+        "ligand_altlocs": [
+          "."
+        ],
+        "ligand_min_occupancy": 1.0,
+        "name": "(3~{R})-6-[[4-(3,5-dimethyl-1~{H}-pyrazol-4-yl)pyrimidin-2-yl]amino]-1,3-dimethyl-4-propan-2-yl-3~{H}-quinoxalin-2-one",
+        "rscc": 0.945,
+        "smiles_stereo": "Cc1c(c(n[nH]1)C)c2ccnc(n2)Nc3ccc4c(c3)N([C@@H](C(=O)N4C)C)C(C)C"
+      },
+      "pdb_id": "8WQO",
+      "polymer": {
+        "aligned_uniprot_range": [
+          42,
+          165
+        ],
+        "auth_asym_id": "A",
+        "chain_count": 1,
+        "mutation_count": 0,
+        "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELP",
+        "sequence_length": 124,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1021/acs.jmedchem.4c01933",
+      "r_free": 0.2122,
+      "resolution_A": 1.13,
+      "selection_rationale": "High-similarity chiral (3R) quinoxalin-2-one inhibitor (DI106) anchoring the high-similarity end of the novelty gradient with 3D chirality validation.",
+      "title": "Crystal structure of BRD4-BD1 bound with DI106"
+    },
+    {
+      "deposit_date": "2024-03-09",
+      "initial_release_date": "2025-03-12",
+      "ligand": {
+        "all_pdb_entries_with_comp_id": [
+          "8YMH"
+        ],
+        "canonical_isomeric_smiles": "C[C@@H]1CN(S(C)(=O)=O)CCN1Cc1cc2c(=O)n(C)cc(-c3ccn(C)n3)c2o1",
+        "chiral_center_count": 1,
+        "chiral_centers": [
+          {
+            "atom_idx": 1,
+            "cip": "R"
+          }
+        ],
+        "comp_id": "A1LZE",
+        "covalent_bond_count": 0,
+        "formula": "C19 H25 N5 O4 S",
+        "formula_weight": 419.498,
+        "heavy_atom_count": 29,
+        "ideal_sdf_path": "data/phase4/ccd/A1LZE_ideal.sdf",
+        "inchikey": "XQODQNSFZKRZIC-CYBMUJFWSA-N",
+        "is_chiral": true,
+        "is_macrocycle": false,
+        "ligand_altlocs": [
+          "."
+        ],
+        "ligand_min_occupancy": 1.0,
+        "name": "5-methyl-2-{[(2R)-2-methyl-4-methylsulfonyl-piperazin-1-yl]methyl}-7-(1-methylpyrazol-3-yl)furo[3,2-c]pyridin-4-one",
+        "rscc": 0.984,
+        "smiles_stereo": "C[C@@H]1CN(CCN1Cc2cc3c(o2)C(=CN(C3=O)C)c4ccn(n4)C)S(=O)(=O)C"
+      },
+      "pdb_id": "8YMH",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          168
+        ],
+        "auth_asym_id": "A",
+        "chain_count": 1,
+        "mutation_count": 0,
+        "sequence": "GSMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+        "sequence_length": 128,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1016/j.bmcl.2024.129848",
+      "r_free": 0.2084,
+      "resolution_A": 1.04,
+      "selection_rationale": "Low-similarity ultra-high-resolution (1.04 A) chiral (2R) furo[3,2-c]pyridin-4-one sulfonylpiperazine combining low-similarity novelty with 3D chirality validation.",
+      "title": "BRD4-BD1 in complex with 5-methyl-2-{[(2R)-2-methyl-4-methylsulfonyl-piperazin-1-yl]methyl}-7-(1-methylpyrazol-3-yl)furo[3,2-c]pyridin-4-one"
+    },
+    {
+      "deposit_date": "2024-07-01",
+      "initial_release_date": "2024-08-07",
+      "ligand": {
+        "all_pdb_entries_with_comp_id": [
+          "32SC",
+          "9FWX"
+        ],
+        "canonical_isomeric_smiles": "Cc1nnc2ccc(NCCc3ccccc3)nn12",
+        "chiral_center_count": 0,
+        "chiral_centers": [],
+        "comp_id": "A1IGX",
+        "covalent_bond_count": 0,
+        "formula": "C14 H15 N5",
+        "formula_weight": 253.302,
+        "heavy_atom_count": 19,
+        "ideal_sdf_path": "data/phase4/ccd/A1IGX_ideal.sdf",
+        "inchikey": "PVZFGNSODNZOQM-UHFFFAOYSA-N",
+        "is_chiral": false,
+        "is_macrocycle": false,
+        "ligand_altlocs": [
+          "."
+        ],
+        "ligand_min_occupancy": 1.0,
+        "name": "3-methyl-~{N}-(2-phenylethyl)-[1,2,4]triazolo[4,3-b]pyridazin-6-amine",
+        "rscc": 0.934,
+        "smiles_stereo": "Cc1nnc2n1nc(cc2)NCCc3ccccc3"
+      },
+      "pdb_id": "9FWX",
+      "polymer": {
+        "aligned_uniprot_range": [
+          44,
+          168
+        ],
+        "auth_asym_id": "A",
+        "chain_count": 1,
+        "mutation_count": 0,
+        "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+        "sequence_length": 127,
+        "uniprot_accession": "O60885"
+      },
+      "primary_citation_doi": "10.1021/acs.jmedchem.4c01128",
+      "r_free": 0.1901,
+      "resolution_A": 1.25,
+      "selection_rationale": "Required Phase 2/4 held-out complex (MEN1404BS; 1.25 A); moderate similarity to pre-cutoff BRD4-BD1 (nearest neighbor KCL in 8GQ0) despite low pairwise similarity (10/64) to 4MEN/25K. Duplicate 32SC excluded.",
+      "title": "Crystal structure of BRD4 BD1 with MEN1404BS."
+    }
+  ],
+  "cutoff_date": "2023-06-01",
+  "cutoff_rule": "initial_release_date > 2023-06-01 (strictly post-Boltz-2 PDB structural cutoff)",
+  "excluded_duplicates": [
+    {
+      "assessment_reference": "data/phase2/review/32SC_assessment.json",
+      "duplicate_of_pdb_id": "9FWX",
+      "earliest_public_release_date": "2024-08-07",
+      "excluded_initial_release_date": "2026-08-05",
+      "excluded_pdb_id": "32SC",
+      "ligand_comp_id": "A1IGX",
+      "reason": "Exact coordinate duplicate of 9FWX (protein CA RMSD 6.61e-15 A, ligand RMSD 5.67e-15 A across all 1081 heavy atoms); not an independent 2026 structure."
+    }
+  ],
+  "reference_control_ligand": {
+    "canonical_isomeric_smiles": "Cc1ccc(CN(C)c2cc(C)nc3ncnn23)cc1",
+    "comp_id": "25K",
+    "heavy_atom_count": 20,
+    "inchikey": "JAEVUMCKPBRDAJ-UHFFFAOYSA-N",
+    "pdb_id": "4MEN",
+    "sdf_path": "data/ccd/25K_ideal.sdf"
+  },
+  "retrieved_utc": "2026-12-11T16:18:33Z",
+  "schema_version": "1.0",
+  "selection_criteria": {
+    "max_resolution_A": 2.2,
+    "min_ligand_heavy_atoms": 12,
+    "require_chiral_representation": true,
+    "require_full_occupancy_no_altlocs": true,
+    "require_monomeric_single_chain_bd1": true,
+    "require_non_covalent": true,
+    "require_unique_inchikey_and_not_in_pre_cutoff_corpus": true,
+    "require_wildtype_uniprot_o60885": true,
+    "target_novelty_diversity": "Span low (<0.40), moderate (0.40-0.65), and high (>=0.65) max Tanimoto similarity to the pre-cutoff BRD4-BD1 corpus."
+  }
+}
